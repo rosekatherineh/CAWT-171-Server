@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <title>Ocean Resort and Marina</title>
-
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <style>
         * {
@@ -121,7 +121,75 @@
             margin-top: 10px;
         }
 
+        aside img {
+            max-width: 100%;
+            height: auto;
+        }
+
         /*   MEDIA QUERIES Here    */
+        @media screen and (max-width: 960px) {
+            #outer {
+                width: 100%;
+                margin: 20px auto;
+            }
+
+            main {
+                float: none;
+                width: 100%;
+                padding: 15px 20px;
+                box-sizing: border-box;
+            }
+
+            aside {
+                width: 100%;
+                margin-left: 0;
+                padding: 15px 20px;
+                box-sizing: border-box;
+                overflow: hidden;
+            }
+
+            aside figure {
+                float: left;
+                width: 50%;
+                padding: 10px;
+                margin: 0;
+                box-sizing: border-box;
+            }
+
+            aside img {
+                max-width: 100%;
+                height: auto;
+            }
+        }
+
+        @media screen and (max-width: 600px) {
+            #outer {
+                width: 100%;
+                margin: 0;
+                box-shadow: none;
+            }
+
+            h1 {
+                font-size: 1.5em;
+                background-image: none;
+                text-align: center;
+            }
+
+            nav li {
+                float: none;
+                border-bottom: 1px solid #999;
+            }
+
+            nav a {
+                text-align: center;
+                padding: 12px;
+            }
+
+            aside figure {
+                float: none;
+                width: 100%;
+            }
+        }
     </style>
 </head>
 
