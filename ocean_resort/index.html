@@ -121,73 +121,60 @@
             margin-top: 10px;
         }
 
-        aside img {
-            max-width: 100%;
-            height: auto;
+        /* Rose's Styles*/
+        #outer {
+            width: 100%;
+            margin: 0px;
+        }
+
+        h1 {
+            margin: 0px;
+        }
+
+        main {
+            width: 75%;
+        }
+
+        aside {
+            width: 25%;
         }
 
         /*   MEDIA QUERIES Here    */
-        @media screen and (max-width: 960px) {
-            #outer {
-                width: 100%;
-                margin: 20px auto;
+
+        @media (max-width: 1040px) {
+            aside img {
+                max-width: 100%;
             }
+        }
+
+        @media (max-width: 960px) {
 
             main {
-                float: none;
                 width: 100%;
-                padding: 15px 20px;
-                box-sizing: border-box;
+                float: none;
             }
 
             aside {
                 width: 100%;
-                margin-left: 0;
-                padding: 15px 20px;
-                box-sizing: border-box;
-                overflow: hidden;
+                margin-left: 0px;
             }
 
             aside figure {
-                float: left;
                 width: 50%;
-                padding: 10px;
-                margin: 0;
-                box-sizing: border-box;
-            }
-
-            aside img {
-                max-width: 100%;
-                height: auto;
+                float: left;
             }
         }
 
-        @media screen and (max-width: 600px) {
-            #outer {
+        @media (max-width: 600px) {
+            figure {
                 width: 100%;
-                margin: 0;
-                box-shadow: none;
-            }
-
-            h1 {
-                font-size: 1.5em;
-                background-image: none;
-                text-align: center;
-            }
-
-            nav li {
                 float: none;
-                border-bottom: 1px solid #999;
             }
 
-            nav a {
-                text-align: center;
-                padding: 12px;
-            }
-
-            aside figure {
-                float: none;
+            li {
                 width: 100%;
+                float: none;
+                border-bottom: 1px solid #000;
             }
         }
     </style>
@@ -247,9 +234,11 @@
                 <figcaption>Water sports</figcaption>
             </figure>
         </aside>
-        <footer>
-            Copyright &copy; 2015 Ocean Resort and Marina
-        </footer>
+    </div>
+
+    <footer>
+        Copyright &copy; 2015 Ocean Resort and Marina
+    </footer>
     </div> <!-- end outer wrapper -->
 </body>
 
