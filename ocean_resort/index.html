@@ -137,15 +137,17 @@
 
         aside {
             width: 25%;
+            margin-left: 75%;
+        }
+
+        aside img {
+            max-width: 100%;
+            height: auto;
         }
 
         /*   MEDIA QUERIES Here    */
 
-        @media (max-width: 1024px) {
-            aside img {
-                max-width: 100%;
-            }
-        }
+        @media (max-width: 1024px) {}
 
         @media (max-width: 768px) {
 
@@ -166,12 +168,12 @@
         }
 
         @media (max-width: 600px) {
-            figure {
+            aside figure {
                 width: 100%;
                 float: none;
             }
 
-            li {
+            nav li {
                 width: 100%;
                 float: none;
                 border-bottom: 1px solid #000;
@@ -234,11 +236,10 @@
                 <figcaption>Water sports</figcaption>
             </figure>
         </aside>
-    </div>
 
-    <footer>
-        Copyright &copy; 2015 Ocean Resort and Marina
-    </footer>
+        <footer>
+            Copyright &copy; 2015 Ocean Resort and Marina
+        </footer>
     </div> <!-- end outer wrapper -->
 </body>
 
