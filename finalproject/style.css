@@ -14,15 +14,18 @@ nav {
     padding: 1px;
     background-color: white;
     outline: 10px dotted yellow;
-    color: rgb(38, 189, 38);
+    color: rgb(6, 128, 6);
     width: calc(100% - 40px)
 }
 
 nav ul {
     display: flex;
+    flex-wrap: wrap;
     overflow: hidden;
     list-style-type: none;
-    justify-content: space-around;
+    margin: 0;
+    padding: 0;
+    justify-content: space-evenly;
 }
 
 nav a {
@@ -57,8 +60,25 @@ a:link {
 }
 
 a:hover {
-    color: rgb(126, 7, 104);
-    font-weight: bolder;
+    background-size: 0 3px, 100% 3px;
+}
+
+a {
+    background:
+        linear-gradient(to right,
+            rgb(255, 255, 255),
+            rgb(255, 255, 255)),
+        linear-gradient(to right,
+            rgba(255, 0, 0, 1),
+            rgba(255, 145, 0, 1),
+            rgba(190, 200, 0, 1),
+            rgba(20, 200, 0, 1),
+            rgba(0, 100, 200, 1),
+            rgb(190, 0, 200));
+    background-size: 100% 3px, 0 3px;
+    background-position: 100% 100%, 0 100%;
+    background-repeat: no-repeat;
+    transition: background-size 400ms;
 }
 
 .main {
