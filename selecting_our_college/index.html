@@ -188,6 +188,55 @@
         }
 
         /* Rose's styles */
+        #college div:nth-of-type(even) {
+            background-color: #eee;
+        }
+
+        .submenu::after {
+            content: "";
+            display: inline-block;
+            width: 1em;
+            height: 1em;
+            background-image: url(images/icon_arrow.png);
+        }
+
+        h3::before {
+            content: '"';
+            color: navy;
+            font-size: 1.5em;
+        }
+
+        h3::after {
+            content: '"';
+            color: navy;
+            font-size: 1.5em;
+        }
+
+        #college div:last-child,
+        #webd div:last-child {
+            border-bottom: 1px dotted navy;
+        }
+
+        #webd div p:first-of-type::first-line {
+            color: navy;
+        }
+
+        #webd div p:last-child {
+            font-style: italic;
+        }
+
+        #newsletter:invalid {
+            border: red;
+        }
+
+        #newsletter:valid {
+            border: black;
+        }
+
+        #newsletter input:focus {
+            border: red;
+            border-width: 1em;
+        }
     </style>
 </head>
 
