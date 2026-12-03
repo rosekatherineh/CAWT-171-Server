@@ -230,12 +230,11 @@
             border: 2px solid red;
         }
 
-        input:valid,
-        textarea:valid {
+        input:not([type="submit"]):valid {
             border: 2px solid black;
         }
 
-        input:focus,
+        input:not([type="submit"]):not([type="reset"]):focus,
         textarea:focus {
             border: 3px solid red;
         }
