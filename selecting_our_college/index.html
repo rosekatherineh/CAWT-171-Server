@@ -225,15 +225,18 @@
             font-style: italic;
         }
 
-        #newsletter input:invalid {
-            border: 1px solid red;
+        input:invalid,
+        textarea:invalid {
+            border: 2px solid red;
         }
 
-        #newsletter input:valid {
-            border: 1px solid black;
+        input:valid,
+        textarea:valid {
+            border: 2px solid black;
         }
 
-        #newsletter input:focus {
+        input:focus,
+        textarea:focus {
             border: 3px solid red;
         }
     </style>
