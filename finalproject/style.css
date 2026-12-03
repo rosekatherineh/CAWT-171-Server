@@ -53,11 +53,11 @@ footer {
 }
 
 a:link {
-    color: rgb(38, 189, 38);
+    color: rgb(14, 91, 14);
 }
 
 a:hover {
-    color: rgb(255, 0, 208);
+    color: rgb(126, 7, 104);
     font-weight: bolder;
 }
 
