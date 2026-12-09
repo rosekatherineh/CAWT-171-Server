@@ -1,10 +1,4 @@
-body {
-    font-size: 100%;
-    font-family: epilogue, sans-serif;
-    background-image: url(images/pexels-cottonbro-4722583.jpg);
-    background-size: cover;
-    background-color: crimson;
-}
+/* Navigation Bar*/
 
 nav {
     font-size: 20px;
@@ -36,6 +30,7 @@ nav a {
     text-decoration: none;
 }
 
+/* H1 and H2 */
 h1 {
     text-align: center;
     color: white;
@@ -47,16 +42,7 @@ h2 {
     word-spacing: 3px;
 }
 
-footer {
-    display: flex;
-    text-align: center;
-    justify-content: center;
-    text-align: center;
-    padding: 5px;
-    color: rgb(190, 2, 105);
-    background-color: rgb(255, 255, 255);
-}
-
+/* A */
 a:link {
     color: rgb(14, 91, 14);
 }
@@ -83,10 +69,32 @@ a {
     transition: background-size 400ms;
 }
 
+/* Main */
 .main {
     background: rgba(255, 255, 255, .7);
     padding: 2px 2px;
     border-radius: 1em;
     margin-right: auto;
     margin-left: auto;
+    max-width: 100%;
+}
+
+body {
+    font-size: 100%;
+    font-family: epilogue, sans-serif;
+    background-image: url(images/pexels-cottonbro-4722583.jpg);
+    background-size: cover;
+    background-color: crimson;
+}
+
+/* Footer */
+
+footer {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    text-align: center;
+    padding: 5px;
+    color: rgb(190, 2, 105);
+    background-color: rgb(255, 255, 255);
 }
