@@ -9,7 +9,7 @@ nav {
     background-color: white;
     outline: 10px dotted yellow;
     color: rgb(6, 128, 6);
-    width: calc(100% - 40px)
+    width: calc(100% - 40px);
 }
 
 nav ul {
@@ -31,6 +31,7 @@ nav a {
 }
 
 /* H1 and H2 */
+
 h1 {
     text-align: center;
     color: white;
@@ -43,13 +44,6 @@ h2 {
 }
 
 /* A */
-a:link {
-    color: rgb(14, 91, 14);
-}
-
-a:hover {
-    background-size: 0 3px, 100% 3px;
-}
 
 a {
     background:
@@ -69,14 +63,25 @@ a {
     transition: background-size 400ms;
 }
 
+a:link {
+    color: rgb(14, 91, 14);
+}
+
+a:hover {
+    background-size: 0 3px, 100% 3px;
+}
+
+
+
 /* Main */
+
 .main {
     background: rgba(255, 255, 255, .7);
-    padding: 2px 2px;
+    padding: 10px 10px;
     border-radius: 1em;
     margin-right: auto;
     margin-left: auto;
-    max-width: 100%;
+    max-width: 1000px;
 }
 
 body {
@@ -93,7 +98,6 @@ footer {
     display: flex;
     text-align: center;
     justify-content: center;
-    text-align: center;
     padding: 5px;
     color: rgb(190, 2, 105);
     background-color: rgb(255, 255, 255);
