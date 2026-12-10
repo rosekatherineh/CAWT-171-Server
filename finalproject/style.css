@@ -74,8 +74,6 @@ a:hover {
     background-size: 0 3px, 100% 3px;
 }
 
-
-
 /* Main */
 
 .main {
@@ -103,6 +101,7 @@ footer {
     justify-content: center;
     padding: 5px;
     margin-top: 20px;
+    border-radius: 1em;
     color: rgb(190, 2, 105);
     background-color: rgb(255, 255, 255);
 }
